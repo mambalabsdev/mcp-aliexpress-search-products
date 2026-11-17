@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "mamba-aliexpress-search-products": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-aliexpress-search-products"
+      ],
+      "env": {
+        "APIFY_TOKEN": "your-apify-token"
+      }
+    }
+  }
+}

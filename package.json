@@ -1,0 +1,53 @@
+{
+  "name": "@mambalabsdev/mcp-aliexpress-search-products",
+  "version": "1.0.0",
+  "description": "MCP server for AliExpress Search Products: AliExpress search results by keyword with price, rating, and units sold.",
+  "type": "module",
+  "bin": {
+    "mcp-aliexpress-search-products": "./build/index.js"
+  },
+  "files": [
+    "build",
+    "README.md",
+    "LICENSE",
+    "SECURITY.md"
+  ],
+  "scripts": {
+    "build": "tsc && chmod +x build/index.js",
+    "test": "npm run build && node --test test/*.test.js",
+    "prepublishOnly": "npm run build"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "aliexpress",
+    "ecommerce",
+    "product-search",
+    "prices",
+    "dropshipping",
+    "scraper",
+    "apify",
+    "mcp",
+    "apify",
+    "clay"
+  ],
+  "author": "Mamba Labs <labs@mambamindsetgrowth.com>",
+  "license": "MIT",
+  "homepage": "https://apify.com/mambalabs/aliexpress-search-products",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/mambalabsdev/mcp-aliexpress-search-products"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.4.3"
+  },
+  "devDependencies": {
+    "@types/node": "^26.2.0",
+    "typescript": "5.9.3"
+  },
+  "mcpName": "com.mambabuilt/mcp-aliexpress-search-products"
+}
