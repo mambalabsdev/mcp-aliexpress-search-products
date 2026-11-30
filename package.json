@@ -1,6 +1,6 @@
 {
   "name": "@mambalabsdev/mcp-aliexpress-search-products",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "MCP server for AliExpress Search Products: AliExpress search results by keyword with price, rating, and units sold.",
   "type": "module",
   "bin": {
