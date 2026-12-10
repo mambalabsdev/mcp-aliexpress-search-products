@@ -1,0 +1,50 @@
+{
+  "name": "mamba-aliexpress-search-products",
+  "displayName": "AliExpress Search Products",
+  "version": "1.0.1",
+  "description": "MCP server for AliExpress Search Products: AliExpress search results by keyword with price, rating, and units sold.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/aliexpress-search-products",
+  "repository": "https://github.com/mambalabsdev/mcp-aliexpress-search-products",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "aliexpress",
+    "ecommerce",
+    "product-search",
+    "prices",
+    "dropshipping",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/aliexpress-search-products",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-aliexpress-search-products/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-aliexpress-search-products": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-aliexpress-search-products@1.0.1"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}
