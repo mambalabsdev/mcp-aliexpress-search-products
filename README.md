@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs AliExpress Search Products actor on Apify. AliExpress search results as rows.
 
+![AliExpress Search Products output sample](docs/screenshots/aliexpress-search-products.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
