@@ -87,6 +87,8 @@ Every buyer facing input of the actor. Omitted inputs take the actor's own defau
 | `min_price` | number | no | Optional. Lowest price, in the currency above. Applies to keywords. |
 | `max_price` | number | no | Optional. Highest price, in the currency above. Applies to keywords. |
 | `include_ads` | boolean | no | no (default) skips cards AliExpress marks as ads, free. yes returns them with listing_type ad, charged as products. |
+| `track_prices` | boolean | no | yes keeps each product's last price in a key-value store in your own Apify account, so the next run with the same state_key fills previous_price, price_change_pct, and first_seen_at. Default no. Schedule the run to watch prices. |
+| `state_key` | string | no | Optional. Name of the price history, so separate schedules keep separate histories. Letters, digits, and dashes. Default default. |
 | `dedupe` | boolean | no | yes (default) returns each product once per run, so a product found by two searches is charged once. no returns it again on each search. |
 | `max_charge_usd` | number | no | Optional. The run stops before a charge that would pass this amount. Summary rows are always returned. |
 

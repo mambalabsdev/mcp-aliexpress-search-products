@@ -16,7 +16,7 @@ const ACTOR_REQUIRED = [];
 // Every input the live actor exposes to a buyer must be exposed by the tool.
 // Hidden schema fields are excluded by rule: source_tag is the landing page
 // attribution tag the actor sets for itself, not something a caller supplies.
-const ACTOR_INPUTS = ["currency","dedupe","include_ads","keywords","max_charge_usd","max_price","max_products_per_search","min_price","search_urls","ship_to","sort"];
+const ACTOR_INPUTS = ["currency","dedupe","include_ads","keywords","max_charge_usd","max_price","max_products_per_search","min_price","search_urls","ship_to","sort","state_key","track_prices"];
 // The actor takes no key of any kind.
 
 // Speak MCP over stdio to the built server and return the tools/list result.
