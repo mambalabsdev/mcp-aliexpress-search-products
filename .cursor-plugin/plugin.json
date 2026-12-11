@@ -1,7 +1,7 @@
 {
   "name": "mcp-aliexpress-search-products",
   "displayName": "AliExpress Search Products",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "MCP server for AliExpress Search Products: AliExpress search results by keyword with price, rating, and units sold.",
   "author": {
     "name": "Mamba Labs",
